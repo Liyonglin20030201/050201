@@ -1,0 +1,15 @@
+# 深度学习框架
+torch>=2.0.0
+torchvision>=0.15.0
+
+# 数据处理
+numpy>=1.24.0
+
+# 可视化
+matplotlib>=3.7.0
+
+# 机器学习评估
+scikit-learn>=1.2.0
+
+# 日志记录（可选，用于 TensorBoard）
+tensorboard>=2.13.0
